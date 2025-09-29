@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>حسام مصطفى إبراهيم — سيرة ذاتية</title>
+  <meta name="description" content="سيرة ذاتية عربية احترافية لحسام مصطفى إبراهيم: مستشار تدريب وكاتب صحفي وخبير لغة عربية وإعلام وذكاء اصطناعي، بخبرة تتجاوز 20 عامًا، مع شهادات دولية ومؤلفات متعددة." />
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root{
+      --bg:#f7f7fb;
+      --card:#ffffff;
+      --text:#111827;
+      --muted:#6b7280;
+      --primary:#7c3aed; /* purple */
+      --primary-2:#06b6d4; /* cyan */
+      --accent:#f59e0b;  /* amber */
+      --ok:#10b981;      /* green */
+      --danger:#ef4444;  /* red */
+      --shadow: 0 8px 24px rgba(0,0,0,.08);
+      --radius:16px;
+      --divider: linear-gradient(90deg, var(--primary) 0%, var(--primary-2) 50%, var(--accent) 100%);
+    }
+    [data-theme="dark"]{
+      --bg:#0b0d12;
+      --card:#11131a;
+      --text:#e5e7eb;
+      --muted:#9ca3af;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    html{scroll-behavior:smooth;}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--text);
+      font: 16px/1.8 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Kufi Arabic", "Noto Sans Arabic", "Almarai", Arial, sans-serif;
+    }
+
+    /* Header */
+    header{
+      position:relative;
+      padding: clamp(28px, 6vw, 64px) 20px;
+      overflow:hidden;
+      background: linear-gradient(135deg, color-mix(in oklab, var(--primary) 88%, transparent), color-mix(in oklab, var(--primary-2) 82%, transparent));
+      color:#fff;
+      box-shadow: var(--shadow);
+      isolation:isolate;
+    }
+    header::before, header::after{
+      content:"";
+      position:absolute; inset:auto -10% -40% -10%;
+      height:180%;
+      background:
+        radial-gradient(180px 80px at 20% 30%, rgba(255,255,255,.15), transparent),
+        radial-gradient(160px 70px at 80% 60%, rgba(255,255,255,.10), transparent),
+        radial-gradient(120px 50px at 40% 90%, rgba(255,255,255,.08), transparent);
+      transform: translateY(var(--float,0));
+      pointer-events:none;
+      z-index:-1;
+    }
+    .header-top{
+      display:flex; gap:16px; align-items:center; justify-content:space-between; flex-wrap:wrap;
+    }
+    .brand{
+      display:flex; gap:16px; align-items:center;
+    }
+    .avatar{
+      width:64px; height:64px; border-radius:50%; background:rgba(255,255,255,.25);
+      display:grid; place-items:center; box-shadow: inset 0 0 0 2px rgba(255,255,255,.3);
+    }
+    .avatar svg{width:36px; height:36px; opacity:.9}
+    .title h1{margin:0; font-size:clamp(24px, 3.6vw, 40px); letter-spacing:.3px}
+    .title p{margin:.25rem 0 0; opacity:.95}
+    .header-actions{display:flex; gap:10px; flex-wrap:wrap}
+    .btn{
+      --bgc: #fff; --fgc: #111827;
+      appearance:none; border:0; padding:10px 14px; border-radius:12px;
+      background: var(--bgc); color: var(--fgc); cursor:pointer; font-weight:700;
+      box-shadow: var(--shadow); transition: transform .15s ease, box-shadow .2s ease, background .2s ease;
+    }
+    .btn:hover{ transform: translateY(-2px); }
+    .btn:active{ transform: translateY(0); }
+    .btn.primary{ --bgc: #111827; --fgc:#fff; }
+    .btn.print{ --bgc: #fff; --fgc:#111827; }
+    .tagline{ margin-top:14px; font-weight:600 }
+
+    /* Layout */
+    .wrap{display:grid; grid-template-columns: 290px 1fr; gap:22px; padding:24px; max-width:1200px; margin:auto}
+    aside{
+      position:sticky; top:16px; align-self:start; background:var(--card); border-radius:var(--radius);
+      box-shadow: var(--shadow); padding:18px; height:max-content;
+    }
+    nav ul{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+    nav a{
+      display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 12px; border-radius:10px;
+      color:inherit; text-decoration:none; background: color-mix(in oklab, var(--card), var(--text) 6%);
+      transition: background .2s ease, transform .1s ease;
+    }
+    nav a:hover{ background: color-mix(in oklab, var(--card), var(--text) 10%); transform: translateX(-2px); }
+    nav small{color:var(--muted)}
+
+    main{ display:grid; gap:22px; }
+
+    section{
+      background:var(--card); border-radius:var(--radius); box-shadow: var(--shadow);
+      padding:20px; overflow:hidden;
+    }
+    .sec-title{
+      display:flex; align-items:center; gap:10px; margin:0 0 12px;
+      font-size: clamp(18px, 2.4vw, 22px);
+    }
+    .divider{ height:3px; background:var(--divider); border-radius:999px; margin:10px 0 18px; opacity:.85 }
+
+    /* Contact list */
+    .contact-list{ display:grid; gap:10px }
+    .contact-item{ display:flex; align-items:center; gap:10px }
+    .contact-item svg{ width:20px; height:20px }
+
+    /* Chips */
+    .chips{ display:flex; flex-wrap:wrap; gap:8px; margin-top:8px }
+    .chip{
+      background: color-mix(in oklab, var(--card), var(--text) 8%);
+      padding:6px 10px; border-radius:999px; font-size:.9rem
+    }
+
+    /* Timeline */
+    .timeline{ position:relative; margin:8px 0 0; }
+    .timeline::before{
+      content:""; position:absolute; inset:0 auto 0 18px; width:3px;
+      background: linear-gradient(180deg, var(--primary), var(--primary-2)); border-radius:999px;
+    }
+    .t-item{
+      position:relative; padding:0 0 18px 48px; opacity:.0; transform: translateY(8px);
+    }
+    .t-item .dot{
+      position:absolute; left:10px; top:2px; width:16px; height:16px; border-radius:50%;
+      background:var(--card); box-shadow:0 0 0 4px color-mix(in oklab, var(--primary), transparent 70%), 0 2px 6px rgba(0,0,0,.15);
+    }
+    .t-item h4{ margin:0; font-size:1.05rem }
+    .t-item .meta{ color:var(--muted); font-size:.92rem; margin-top:2px }
+    .t-item ul{ margin:.4rem 0 0 1rem; }
+
+    /* Skills */
+    .skills-grid{ display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:12px; }
+    .skill{
+      border:1px solid color-mix(in oklab, var(--text), transparent 85%); border-radius:14px; padding:12px; background: color-mix(in oklab, var(--card), var(--text) 3%);
+    }
+    .skill h5{ margin:0 0 8px; font-size:1rem }
+    .bar{
+      position:relative; height:10px; border-radius:999px; background: color-mix(in oklab, var(--card), var(--text) 14%);
+      overflow:hidden;
+    }
+    .bar > i{
+      display:block; height:100%; width:var(--val, 0%); background: linear-gradient(90deg, var(--ok), var(--primary));
+      border-radius:999px; transition: width 1s ease-out;
+    }
+    .bar.unknown > i{
+      background: repeating-linear-gradient( 45deg, color-mix(in oklab, var(--text), transparent 82%), color-mix(in oklab, var(--text), transparent 82%) 6px, transparent 6px, transparent 12px);
+    }
+
+    /* Lists */
+    ul{ padding-inline-start: 1.1rem; }
+    li{ margin: .2rem 0; }
+
+    /* Links grid */
+    .links{ display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:10px }
+    .link{
+      display:flex; align-items:center; gap:10px; padding:10px; border-radius:12px; background: color-mix(in oklab, var(--card), var(--text) 6%);
+      text-decoration:none; color:inherit;
+    }
+    .link svg{ width:18px; height:18px }
+
+    /* Footer */
+    footer{ text-align:center; padding:24px; color:var(--muted) }
+
+    /* Reveal animation */
+    .reveal{ opacity:0; transform: translateY(10px); }
+    .revealed{ opacity:1; transform:none; transition: opacity .6s ease, transform .6s ease; }
+
+    /* Top button */
+    #toTop{
+      position:fixed; bottom:18px; left:18px; padding:10px 12px; border-radius:999px; z-index:30;
+      display:none;
+    }
+    #toTop.show{ display:block; }
+
+    /* Print */
+    @media print{
+      :root{ --bg:#fff; --card:#fff; --text:#000; --muted:#444 }
+      header{ box-shadow:none; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+      .wrap{ grid-template-columns: 1fr; padding:0 }
+      aside{ position:static; box-shadow:none; border:0; padding:0; background:transparent }
+      nav{ display:none }
+      section{ box-shadow:none; border:0; }
+      .btn, #toTop{ display:none !important }
+      .divider{ height:2px }
+      a::after{ content:" (" attr(href) ")"; font-size:.9em; color:#333 }
+      @page{ size: A4; margin: 16mm }
+    }
+
+    /* Responsive */
+    @media (max-width: 900px){
+      .wrap{ grid-template-columns: 1fr; }
+      aside{ position:static }
+      .timeline::before{ left:10px }
+      .t-item{ padding-left:38px }
+      .t-item .dot{ left:2px }
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce){
+      *{ animation: none !important; transition: none !important; }
+      header::before, header::after{ display:none }
+    }
+  </style>
+  <script>
+    (function themeInit(){
+      try{
+        const saved = localStorage.getItem('cv-theme');
+        if(saved){ document.documentElement.setAttribute('data-theme', saved); }
+      }catch(e){}
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"حسام مصطفى إبراهيم",
+    "jobTitle":"مستشار تدريب وكاتب صحفي وخبير لغة عربية وإعلام وذكاء اصطناعي",
+    "email":"hosammostafa_it@yahoo.com",
+    "telephone":"+2001006763171",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"١، شارع ٢ العبور، الحي الثاني، محلية المتفرع من يوسف جوهر",
+      "addressCountry":"EG"
+    },
+    "birthDate":"1980-05-20",
+    "nationality":"مصري",
+    "url":"http://www.ektebsa7.com/",
+    "sameAs":[
+      "https://bit.ly/3WPP9fY",
+      "https://bit.ly/44JKuya",
+      "https://bit.ly/3ynNx39",
+      "https://t.me/Ektebsah",
+      "https://www.facebook.com/ektebsa7?mibextid=LQQJ4d",
+      "https://bit.ly/3wNngdU",
+      "https://bit.ly/3UGrGLL",
+      "https://www.youtube.com/watch?v=h_W1YWYkjXQ&list=PL5736sO-VO8jGyocY6sW2ggURuA8-rbb9"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header aria-label="رأس الصفحة">
+    <div class="header-top">
+      <div class="brand" aria-label="الهوية">
+        <div class="avatar" aria-hidden="true">
+          <!-- أيقونة شخص -->
+          <svg viewBox="0 0 24 24" role="img" aria-label="أيقونة شخص" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="7.5" r="4.5"></circle>
+            <path d="M3.5 21c2.2-4.2 6-6.5 8.5-6.5S18.3 16.8 20.5 21"></path>
+          </svg>
+        </div>
+        <div class="title">
+          <h1>حسام مصطفى إبراهيم</h1>
+          <p>مستشار تدريب • كاتب صحفي • خبير لغة عربية والإعلام والذكاء الاصطناعي</p>
+        </div>
+      </div>
+      <div class="header-actions" role="group" aria-label="أزرار سريعة">
+        <button class="btn primary" id="themeBtn" type="button" aria-label="تبديل الوضع الفاتح والداكن">تبديل الثيم</button>
+        <button class="btn print" type="button" onclick="window.print()" aria-label="طباعة السيرة">طباعة</button>
+        <a class="btn" href="حسام مصطفى إبراهيم 2025.pdf" download aria-label="تحميل السيرة الأصلية PDF">تحميل السيرة الأصلية</a>
+      </div>
+    </div>
+    <p class="tagline">خبرة تتجاوز 20 عامًا في التحرير والتدقيق اللغوي وصناعة المحتوى والتدريب والإعلام ودمج الذكاء الاصطناعي في العمل الإعلامي.</p>
+  </header>
+
+  <div class="wrap">
+    <aside aria-label="شريط جانبي للتنقل">
+      <nav aria-label="التنقل بين الأقسام">
+        <ul>
+          <li><a href="#about">نبذة مختصرة <small>About</small></a></li>
+          <li><a href="#experience">الخبرات العملية <small>Timeline</small></a></li>
+          <li><a href="#education">التعليم والشهادات</a></li>
+          <li><a href="#skills">المهارات</a></li>
+          <li><a href="#projects">المشاريع <small>اختياري</small></a></li>
+          <li><a href="#courses">الدورات والجوائز <small>اختياري</small></a></li>
+          <li><a href="#languages">اللغات</a></li>
+          <li><a href="#contact">وسائل التواصل</a></li>
+        </ul>
+      </nav>
+      <div class="divider" aria-hidden="true"></div>
+      <section aria-label="معلومات سريعة">
+        <h3 class="sec-title">معلومات أساسية</h3>
+        <div class="contact-list">
+          <div class="contact-item">
+            <!-- هاتف -->
+            <svg viewBox="0 0 24 24" aria-label="هاتف" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5c0-1.1.9-2 2-2h3l2 4-2 2c1 2 3 4 5 5l2-2 4 2v3c0 1.1-.9 2-2 2 0 0-4 .5-10-5S3 5 3 5z"/></svg>
+            <a href="tel:+2001006763171" aria-label="اتصال">+20 0100 676 3171</a>
+          </div>
+          <div class="contact-item">
+            <!-- بريد -->
+            <svg viewBox="0 0 24 24" aria-label="بريد إلكتروني" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h16v12H4z"/><path d="M4 6l8 6 8-6"/></svg>
+            <a href="mailto:hosammostafa_it@yahoo.com">hosammostafa_it@yahoo.com</a>
+          </div>
+          <div class="contact-item">
+            <!-- موقع -->
+            <svg viewBox="0 0 24 24" aria-label="موقع" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="10" r="3"/><path d="M12 2c4.4 0 8 3.4 8 7.5 0 5.1-7.2 11.9-8 12.5-.8-.6-8-7.4-8-12.5C4 5.4 7.6 2 12 2z"/></svg>
+            <span>١، شارع ٢ العبور، الحي الثاني، متفرع من يوسف جوهر، مصر</span>
+          </div>
+          <div class="contact-item">
+            <!-- بطاقة -->
+            <svg viewBox="0 0 24 24" aria-label="بيانات شخصية" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 14h5"/></svg>
+            <span>مواليد 20 مايو 1980 • الجنسية: مصري</span>
+          </div>
+        </div>
+        <div class="chips" aria-label="مجالات التخصص">
+          <span class="chip">التدقيق اللغوي</span>
+          <span class="chip">التحرير الصحفي</span>
+          <span class="chip">صناعة المحتوى</span>
+          <span class="chip">التدريب</span>
+          <span class="chip">إدارة الفرق</span>
+          <span class="chip">الذكاء الاصطناعي للإعلام</span>
+        </div>
+      </section>
+    </aside>
+
+    <main>
+      <!-- نبذة -->
+      <section id="about" class="reveal" aria-label="نبذة مختصرة">
+        <h2 class="sec-title">نبذة مختصرة</h2>
+        <div class="divider" aria-hidden="true"></div>
+        <article>
+          <p>
+            خبير في اللغة العربية والإعلام وصناعة المحتوى والذكاء الاصطناعي، يتمتع بخبرة تتجاوز 20 عامًا في التحرير والتدقيق والتدريب وإدارة الفرق، ومستشار لغوي لمؤسسات دولية (الأمم المتحدة وغيرها). مؤلف لأكثر من 15 كتابًا، وصاحب حضور رقمي متميز يتجاوز 294 ألف متابع على فيسبوك ونحو 51 ألفًا على يوتيوب.
+          </p>
+        </article>
+      </section>
+
+      <!-- الخبرات العملية -->
+      <section id="experience" class="reveal" aria-label="الخبرات العملية">
+        <h2 class="sec-title">الخبرات العملية (الأحدث أولًا)</h2>
+        <div class="divider" aria-hidden="true"></div>
+
+        <div class="timeline" role="list">
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>قائد فريق نوتيشن بشركة EchoNova — تطوير نماذج الذكاء الاصطناعي</h4>
+            <div class="meta">02/2025 — الآن</div>
+            <ul>
+              <li>قيادة فريق متخصص ودمج الذكاء الاصطناعي في سير العمل.</li>
+            </ul>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>خبير اللغة العربية — هيئة الأمم المتحدة للمرأة</h4>
+            <div class="meta">07/2023 — الآن</div>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>رئيس الديسك المركزي — موقع صحيفة اليوم السعودية</h4>
+            <div class="meta">08/2022 — 08/2023</div>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>مساعد رئيس الديسك المركزي • رئيس التحرير • رئيس قسم الثقافة — جريدة/موقع الطريق</h4>
+            <div class="meta">02/2020 — 12/2023</div>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>رئيس تحرير موقع «اكتب صح» لتعليم اللغة العربية</h4>
+            <div class="meta">2013 — الآن</div>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>مستقل (مدقق ومحرر) لمؤسسات دولية</h4>
+            <div class="meta">2017 — الآن</div>
+            <ul>
+              <li>مجلة Nature (النسخة العربية)، منظمة العمل الدولية، شبكة أريج، منظمة الصحة الدولية.</li>
+            </ul>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>رئيس فريق المحتوى العربي — وزارة الاتصالات المصرية</h4>
+            <div class="meta">04/2019 — 12/2021</div>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>مدير تحرير البرنامج الصباحي — قناة DMC News</h4>
+            <div class="meta">03/2018 — 09/2019</div>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>مستشار اللغة العربية — وزارة البترول المصرية</h4>
+            <div class="meta">2017 — 2018</div>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>مدير المحتوى العربي ورئيس قسم الترجمة — شركة iclick (السعودية)</h4>
+            <div class="meta">2017 — 2019</div>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>رئيس الديسك المركزي — مواقع: مبتدا، دوت مصر، جود نيوز فور مي</h4>
+            <div class="meta">2013 — 2017</div>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>محرر تقني أول — شركة تايا آي تي للبرمجيات</h4>
+            <div class="meta">2009 — 2012</div>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>محرر عام ومشرف صفحات — جرائد: الدستور، التحرير، الطريق</h4>
+            <div class="meta">2010 — 2018</div>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>مدقق لغوي ومحرر ديسك — مجلات: كلمتنا (مصرية)، سيدتي (السعودية)</h4>
+            <div class="meta">2007 — 2010</div>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>مدرس لغة عربية — مدرسة بلقاس الإعدادية المشتركة</h4>
+            <div class="meta">2004 — 2008</div>
+          </div>
+
+          <div class="t-item" role="listitem">
+            <span class="dot" aria-hidden="true"></span>
+            <h4>مدرس حاسب آلي — معاهد خاصة وكلية التربية النوعية (جامعة المنصورة)</h4>
+            <div class="meta">2001 — 2004</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- التعليم والشهادات -->
+      <section id="education" class="reveal" aria-label="التعليم والشهادات">
+        <h2 class="sec-title">التعليم والشهادات</h2>
+        <div class="divider" aria-hidden="true"></div>
+        <article>
+          <ul>
+            <li>ليسانس آداب وتربية (لغة عربية) — جامعة المنصورة — دفعة 2001</li>
+            <li>دبلوم الدراسات العليا في النقد الفني (النقد الأدبي) — أكاديمية الفنون — 2023 — تقدير: جيد جدًا</li>
+            <li>باحث ماجستير — تقنيات الذكاء الاصطناعي في النقد الأدبي — أكاديمية الفنون</li>
+            <li>عضو نقابة الصحفيين المصرية</li>
+          </ul>
+
+          <h3 class="sec-title" style="margin-top:14px">شهادات احترافية</h3>
+          <ul>
+            <li>MCSD (Visual Basic 6.0) • MCP (Visual Basic .NET) • MOS (Microsoft Office Specialist) • MCP (Analyzing Requirements and Defining Solution Architectures)</li>
+            <li>Career Essentials in Generative AI — Microsoft & LinkedIn</li>
+            <li>Google AI Essentials</li>
+            <li>الشهادة الوظيفية لتدريس العربية للأجانب — الجامعة الأمريكية بالقاهرة</li>
+            <li>مدرس مبدع خبير — مجتمع مايكروسوفت للتعليم</li>
+            <li>شهادة في القانون الدولي الإنساني — اللجنة الدولية للصليب الأحمر</li>
+            <li>TOT (تدريب مدربين) — بإشراف الخبير العالمي شريف العطار</li>
+            <li>مهارات التدريب أونلاين — BBC Learning (<!-- ملاحظة: البيانات ناقصة هنا -->)</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- المهارات -->
+      <section id="skills" class="reveal" aria-label="المهارات">
+        <h2 class="sec-title">المهارات</h2>
+        <div class="divider" aria-hidden="true"></div>
+        <!-- ملاحظة: لا تتضمن السيرة مستويات رقمية للمهارات، لذا تُعرض المؤشرات بدون نسب محددة. -->
+        <div class="skills-grid" role="list">
+          <div class="skill" role="listitem">
+            <h5>التدقيق اللغوي</h5>
+            <div class="bar unknown" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="مستوى غير محدد"><i></i></div>
+            <!-- ملاحظة: البيانات ناقصة هنا -->
+          </div>
+          <div class="skill" role="listitem">
+            <h5>التحرير الصحفي</h5>
+            <div class="bar unknown" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+            <!-- ملاحظة: البيانات ناقصة هنا -->
+          </div>
+          <div class="skill" role="listitem">
+            <h5>صناعة المحتوى</h5>
+            <div class="bar unknown" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+            <!-- ملاحظة: البيانات ناقصة هنا -->
+          </div>
+          <div class="skill" role="listitem">
+            <h5>التدريب وإعداد المناهج</h5>
+            <div class="bar unknown" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+            <!-- ملاحظة: البيانات ناقصة هنا -->
+          </div>
+          <div class="skill" role="listitem">
+            <h5>إدارة الفرق والتحرير المركزي</h5>
+            <div class="bar unknown" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+            <!-- ملاحظة: البيانات ناقصة هنا -->
+          </div>
+          <div class="skill" role="listitem">
+            <h5>تطبيقات الذكاء الاصطناعي للإعلام</h5>
+            <div class="bar unknown" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+            <!-- ملاحظة: البيانات ناقصة هنا -->
+          </div>
+        </div>
+      </section>
+
+      <!-- المشاريع (اختياري) -->
+      <section id="projects" class="reveal" aria-label="المشاريع">
+        <h2 class="sec-title">المشاريع</h2>
+        <div class="divider" aria-hidden="true"></div>
+        <!-- ملاحظة: البيانات ناقصة هنا -->
+        <p><!-- ملاحظة: البيانات ناقصة هنا --> لا توجد قائمة مشاريع تفصيلية في السيرة المرفقة.</p>
+      </section>
+
+      <!-- الدورات والجوائز (اختياري) -->
+      <section id="courses" class="reveal" aria-label="الدورات والجوائز">
+        <h2 class="sec-title">الدورات والفعاليات والتدريب</h2>
+        <div class="divider" aria-hidden="true"></div>
+        <article>
+          <h3 class="sec-title" style="margin-top:0">التدريب والمحاضرات</h3>
+          <ul>
+            <li>تدريب إعلامي مع مؤسسات: <strong>free press unlimited</strong>، <strong>أكاديمية كايرو ميديا سكول</strong>، وغيرها — إجمالي متدربين يتجاوز ألفي متدرب.</li>
+            <li>محاضرات بجامعات مصرية: الجامعة الأمريكية، القاهرة، عين شمس، الألسن، قناة السويس، مصر للعلوم، بدر، زويل، البريطانية، ومركز اللغة العربية بجامعة القاهرة، وغيرها.</li>
+            <li>ورش مجانية في عدة محافظات: القاهرة، الإسكندرية، دمنهور، المنيا، أسيوط، كفر الشيخ، طنطا، المحلة...</li>
+            <li>محاضرات خارج مصر: معرض أبوظبي الدولي للكتاب 2024، معرض الكويت للكتاب 2024.</li>
+            <li>محاضر دائم بمكتبة الإسكندرية في اليوم العالمي للغة العربية، ومحاضر بنقابة الصحفيين المصرية.</li>
+          </ul>
+
+          <h3 class="sec-title">أعمال تحرير وتدقيق لغوي بارزة</h3>
+          <ul>
+            <li>التدقيق اللغوي لبوابة مصر الرقمية للحكومة المصرية.</li>
+            <li>التدقيق لتقرير <em>التنمية البشرية في مصر 2021</em> الصادر عن الأمم المتحدة.</li>
+            <li>التدقيق لدراسة <em>العنف ضد المرأة ذات الإعاقة</em> (الأمم المتحدة، 2021).</li>
+            <li>التدقيق والترجمة والصياغة لموقع <em>الأمان الرقمي</em> — معهد جوته.</li>
+            <li>التدقيق والصياغة لاستراتيجية التحول الرقمي للحكومة المصرية — وزارة الاتصالات وتكنولوجيا المعلومات.</li>
+            <li>التدقيق في مونتاج مسلسل <em>رسالة الإمام</em> — رمضان 2023 (بطولة خالد النبوي).</li>
+            <li>تحرير أدبي لكتب متعددة عُرضت في معرض القاهرة للكتاب 2025.</li>
+          </ul>
+
+          <h3 class="sec-title">كتب الأسلوب (Style Book)</h3>
+          <ul>
+            <li>إعداد كتب أسلوب لمؤسسات: مجلة أكتوبر (دار المعارف)، جريدة الطريق، منصات: دوت مصر، مبتدا، منشور، سوبر ماما، وصحيفة اليوم السعودية.</li>
+          </ul>
+
+          <h3 class="sec-title">ورش متخصصة</h3>
+          <ul>
+            <li>دبلومة صناعة المحتوى بالذكاء الاصطناعي • صناعة المحتوى الإبداعي بالذكاء الاصطناعي</li>
+            <li>الأخطاء الإملائية والنحوية والأسلوبية الشائعة في العربية</li>
+            <li>صناعة الريلز (من الفكرة للتصوير والمونتاج والتسويق)</li>
+            <li>صناعة البودكاست</li>
+            <li>إعداد الدورات التدريبية (المنهج، الشرح أونلاين، التسجيل، المونتاج، أدوات التقويم)</li>
+            <li>كيف تُصبح محرر ديسك؟ • العربية للإعلاميين والمذيعين</li>
+            <li>فن التلخيص وتقنيات الذكاء الاصطناعي المساعدة • التدقيق اللغوي بالذكاء الاصطناعي</li>
+            <li>برنامج Microsoft Word من الألف إلى الياء • المونتاج ببرنامج Camtasia • أساسيات بايثون</li>
+          </ul>
+        </article>
+
+        <h2 class="sec-title" style="margin-top:18px">المؤلفات</h2>
+        <div class="divider" aria-hidden="true"></div>
+        <article>
+          <ul>
+            <li><em>عطايا الأربعين</em> (2025) — مقالات، دار كيان</li>
+            <li><em>كتاب الحب</em> (الطبعة الثانية، 2021) — عصير الكتب</li>
+            <li><em>كتاب الونس</em> (الطبعة الرابعة، 2020) — دار تويا</li>
+            <li><em>كتاب التعافي</em> (الطبعة الثانية عشرة، 2019) — دار تويا</li>
+            <li><em>لدي الكثير جدًا لأقوله لك</em> (الطبعة الثالثة، 2018) — دار تشكيل</li>
+            <li><em>بتوقيت القاهرة</em> — رواية، دار دون</li>
+            <li><em>أسود لامع بطريقة غادرة</em> — قصص قصيرة، دار تشكيل</li>
+            <li><em>يوميات مدرس في الأرياف</em> — متتالية ساخرة، دار اكتب</li>
+          </ul>
+          <h4>تحت الإعداد</h4>
+          <ul>
+            <li><em>اكتب صح</em> — طريقة مبتكرة لتعليم العربية لغير المتخصصين، مع تدريب مباشر وأتمتة بالماكرو وتوظيف الذكاء الاصطناعي في الصياغة والمراجعة.</li>
+            <li><em>الذكاء الاصطناعي ببساطة</em> — دراسات عملية لتسخير النماذج في إنتاج محتوى عربي.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- اللغات -->
+      <section id="languages" class="reveal" aria-label="اللغات">
+        <h2 class="sec-title">اللغات</h2>
+        <div class="divider" aria-hidden="true"></div>
+        <ul>
+          <!-- ملاحظة: البيانات ناقصة هنا -->
+        </ul>
+      </section>
+
+      <!-- وسائل التواصل والروابط -->
+      <section id="contact" class="reveal" aria-label="وسائل التواصل">
+        <h2 class="sec-title">وسائل التواصل</h2>
+        <div class="divider" aria-hidden="true"></div>
+
+        <div class="contact-list" style="margin-bottom:10px">
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" aria-label="هاتف" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5c0-1.1.9-2 2-2h3l2 4-2 2c1 2 3 4 5 5l2-2 4 2v3c0 1.1-.9 2-2 2 0 0-4 .5-10-5S3 5 3 5z"/></svg>
+            <a href="tel:+2001006763171">+20 0100 676 3171</a>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" aria-label="بريد" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h16v12H4z"/><path d="M4 6l8 6 8-6"/></svg>
+            <a href="mailto:hosammostafa_it@yahoo.com">hosammostafa_it@yahoo.com</a>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" aria-label="موقع ويب" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19M12 2.5c2.5 3 4 6.5 4 9.5s-1.5 6.5-4 9.5c-2.5-3-4-6.5-4-9.5s1.5-6.5 4-9.5z"/></svg>
+            <a href="http://www.ektebsa7.com/">www.ektebsa7.com</a>
+          </div>
+        </div>
+
+        <div class="links" role="list">
+          <a class="link" role="listitem" href="https://bit.ly/3WPP9fY">
+            <!-- ويكيبيديا -->
+            <svg viewBox="0 0 24 24" aria-label="ويكيبيديا"><path fill="currentColor" d="M3 5h5l4 10 4-10h5l-1 2h-2l-6 14h-2L6 7H4"/></svg>
+            <span>ويكيبيديا</span>
+          </a>
+          <a class="link" role="listitem" href="https://bit.ly/44JKuya">
+            <!-- لينكدإن -->
+            <svg viewBox="0 0 24 24" aria-label="لينكدإن"><path fill="currentColor" d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3 8h3v13H3zM10 8h3v2h.1c.4-.8 1.6-1.7 3.3-1.7 3.6 0 4.3 2.3 4.3 5.4V21h-3v-6.3c0-1.5 0-3.3-2-3.3s-2.3 1.6-2.3 3.2V21H10z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a class="link" role="listitem" href="https://bit.ly/3ynNx39">
+            <!-- فيسبوك -->
+            <svg viewBox="0 0 24 24" aria-label="فيسبوك"><path fill="currentColor" d="M13 3h4a1 1 0 0 1 1 1v3h-3c-.6 0-1 .4-1 1v3h4l-1 4h-3v7h-4v-7H8v-4h2V8a5 5 0 0 1 5-5z"/></svg>
+            <span>Facebook</span>
+          </a>
+          <a class="link" role="listitem" href="https://t.me/Ektebsah">
+            <!-- تيليجرام -->
+            <svg viewBox="0 0 24 24" aria-label="تيليجرام"><path fill="currentColor" d="M21 3 3.5 10.2c-1 .4-.9 1.9.2 2.2L8 13.8l1 4c.2.9 1.3 1.2 2 .6l2.8-2.5 4.3 3.2c.8.6 1.9.1 2.1-.9L23 4.7c.2-1.1-.8-2-2-1.7z"/></svg>
+            <span>Telegram</span>
+          </a>
+          <a class="link" role="listitem" href="https://www.youtube.com/watch?v=h_W1YWYkjXQ&list=PL5736sO-VO8jGyocY6sW2ggURuA8-rbb9">
+            <!-- يوتيوب -->
+            <svg viewBox="0 0 24 24" aria-label="يوتيوب"><path fill="currentColor" d="M23 12s0-4.2-.5-6.2c-.3-1.3-1.3-2.2-2.6-2.3C17.6 3 12 3 12 3s-5.6 0-7.9.5C2.7 3.6 1.7 4.5 1.4 5.8 1 7.8 1 12 1 12s0 4.2.4 6.2c.3 1.3 1.3 2.2 2.6 2.3C6.4 21 12 21 12 21s5.6 0 7.9-.5c1.3-.1 2.3-1 2.6-2.3.4-2 .5-6.2.5-6.2zM10 8l6 4-6 4V8z"/></svg>
+            <span>YouTube</span>
+          </a>
+          <a class="link" role="listitem" href="https://www.facebook.com/ektebsa7?mibextid=LQQJ4d">
+            <!-- صفحة اكتب صح -->
+            <svg viewBox="0 0 24 24" aria-label="فيسبوك اكتب صح"><path fill="currentColor" d="M13 3h4a1 1 0 0 1 1 1v3h-3c-.6 0-1 .4-1 1v3h4l-1 4h-3v7h-4v-7H8v-4h2V8a5 5 0 0 1 5-5z"/></svg>
+            <span>اكتب صح (Facebook)</span>
+          </a>
+          <a class="link" role="listitem" href="http://www.ektebsa7.com/">
+            <!-- موقع -->
+            <svg viewBox="0 0 24 24" aria-label="موقع"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2.5 12h19M12 2.5c2.5 3 4 6.5 4 9.5s-1.5 6.5-4 9.5c-2.5-3-4-6.5-4-9.5s1.5-6.5 4-9.5z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+            <span>الموقع الرسمي</span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer aria-label="تذييل">
+    <small>نسخة HTML صُممت للعمل أوفلاين والطباعة بنوع A4، مع دعم RTL والوضعين الفاتح/الداكن.</small>
+  </footer>
+
+  <button id="toTop" class="btn" type="button" aria-label="العودة للأعلى">▲</button>
+
+  <script>
+    // Theme toggle with localStorage
+    document.getElementById('themeBtn').addEventListener('click', () => {
+      const root = document.documentElement;
+      const current = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', current);
+      try{ localStorage.setItem('cv-theme', current); }catch(e){}
+    });
+
+    // IntersectionObserver for reveal on scroll
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const revealEls = Array.from(document.querySelectorAll('.reveal, .t-item'));
+    if(!prefersReduced && 'IntersectionObserver' in window){
+      const io = new IntersectionObserver((entries, obs)=>{
+        entries.forEach(e=>{
+          if(e.isIntersecting){
+            e.target.classList.add('revealed');
+            // animate skill bars once
+            if(e.target.classList.contains('skill')){
+              const bar = e.target.querySelector('.bar > i');
+              if(bar && !bar.dataset.done){
+                bar.dataset.done = '1';
+                // If we had real levels we'd use them; here keep 0 to avoid تخمين.
+                // bar.style.setProperty('--val','0%');
+              }
+            }
+            obs.unobserve(e.target);
+          }
+        });
+      }, {threshold:.15});
+      revealEls.forEach(el=>io.observe(el));
+    }else{
+      revealEls.forEach(el=>el.classList.add('revealed'));
+    }
+
+    // Back to top
+    const toTop = document.getElementById('toTop');
+    window.addEventListener('scroll', ()=>{
+      if(window.scrollY > 300){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    });
+    toTop.addEventListener('click', ()=> window.scrollTo({top:0, behavior: prefersReduced ? 'auto' : 'smooth'}));
+  </script>
+
+  <!-- Citation: PDF data came from the uploaded file name; placeholders remain where data was incomplete. -->
+</body>
+</html>
